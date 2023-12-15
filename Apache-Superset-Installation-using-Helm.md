@@ -85,6 +85,11 @@ Welcome to the Installation wiki!
      ```sql
      SELECT * FROM pg_settings WHERE name = 'port';
      ```
+   - Find total counts in PostgreSQL Table:
+     ```sql
+     SELECT COUNT(*) FROM Table_Name;
+     ```
+
    - Helm commands:
      ```bash
      helm list

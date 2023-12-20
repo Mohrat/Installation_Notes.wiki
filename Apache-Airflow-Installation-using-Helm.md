@@ -35,9 +35,9 @@
 **5. Port Forwarding:**
    - Forward ports to access Apache Airflow UI:
      ```bash
-     kubectl port-forward pod/airflow-pod-name 8088:8088 --address='0.0.0.0'
+     kubectl port-forward pod/airflow-pod-name 8080:8080 --address='0.0.0.0'
      ```
-     - Access Apache Airflow UI at `http://localhost:8088`
+     - Access Apache Airflow UI at `http://localhost:8080`
 
 **6. Helm Uninstalling:**
    - Delete the Apache Airflow release and its resources:
